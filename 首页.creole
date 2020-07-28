@@ -1,0 +1,5 @@
+
+* # IServiceCollection services = new ServiceCollection();
+* # services.AddEventBus();
+* # ----
+
